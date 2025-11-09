@@ -28,9 +28,13 @@ export function Header() {
     <header className="border-b bg-gray-900 w-full fixed top-0 z-50">
       <div className="container mx-auto px-4 py-3 flex justify-between items-center">
         {/* Логотип + Название — ссылка на главную */}
-        <Link href="/" className="flex items-center space-x-2 shrink-0">
-          <div className="w-8 h-8 bg-blue-700 rounded shrink-0"></div>
-          <span className="font-bold text-lg text-gray-200 whitespace-nowrap">{t('common.studioName')}</span>
+        <Link href="/" className="flex items-center gap-1 hover:text-gray-400 transition">
+          <img
+            src="/logo.png"
+            alt="Q354 Logo"
+            className="h-14 w-auto" // Настрой размер по желанию: h-8 = 32px, h-10 = 40px и т.д.
+          />
+          <span className="text-xl font-bold">{t('common.studioName')}</span>
         </Link>
 
         {/* Десктопная навигация - скрывается на мобильных */}

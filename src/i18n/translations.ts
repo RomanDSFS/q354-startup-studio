@@ -10,7 +10,7 @@ export const translations = {
       contacts: 'Контакты',
     },
     common: {
-      studioName: 'Студия стартапов',
+      studioName: 'Q354 Студия стартапов',
       languageSwitch: 'EN',
       conceptPrototype: ' Концептуальный прототип — этот веб-сайт отражает наше видение Q354 Startup Studio. Реальные проекты и предложения будут запущены в ближайшем будущем.',
     },
@@ -20,7 +20,7 @@ export const translations = {
         title: 'Инвесторам',
         description: 'Мы стремимся к сотрудничеству с инвесторами, которые разделяют нашу страсть к инновациям и нашу приверженность созданию успешных компаний.',
         whyInvest: {
-          title: 'Почему стоит инвестировать в нас?',
+          title: 'Почему стоит инвестировать с нами?',
           description: 'Мы предлагаем уникальную возможность стать частью экосистемы стартапов, где каждая идея тщательно отбирается и развивается для максимального успеха. Наша команда экспертов обеспечивает полный цикл разработки — от концепции до выхода на рынок.'
         },
         approach: {
@@ -105,7 +105,7 @@ export const translations = {
       contacts: 'Contacts',
     },
     common: {
-      studioName: 'Startup Studio',
+      studioName: 'Q354 Startup Studio',
       languageSwitch: 'RU',
       conceptPrototype: 'Concept prototype — this site reflects our vision for Q354 Startup Studio. Actual projects and offerings will be launched soon.',
     },
